@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b4dut7g40p8t"]
+
+[ext_resource type="Script" uid="uid://dtb3t0r76ketg" path="res://Scripts/main_level.gd" id="1_vly50"]
+[ext_resource type="PackedScene" uid="uid://bhdwdqyr4i7bx" path="res://Scenes/shcl_star.tscn" id="2_c5erv"]
+
+[node name="Level1" type="Node" unique_id=1056745974]
+script = ExtResource("1_vly50")
+
+[node name="ShclStar" parent="." unique_id=464818751 instance=ExtResource("2_c5erv")]
+position = Vector2(225, 137)
+
+[node name="ShclStar2" parent="." unique_id=308732211 instance=ExtResource("2_c5erv")]
+position = Vector2(357, 286)
+
+[node name="ShclStar3" parent="." unique_id=891657061 instance=ExtResource("2_c5erv")]
+position = Vector2(755, 435)
+
+[node name="ShclStar4" parent="." unique_id=1740010469 instance=ExtResource("2_c5erv")]
+position = Vector2(709, 194)
+
+[node name="ShclStar5" parent="." unique_id=1485665894 instance=ExtResource("2_c5erv")]
+position = Vector2(126, 495)
+
+[node name="ShclStar6" parent="." unique_id=279714728 instance=ExtResource("2_c5erv")]
+position = Vector2(471, 365)
+color = Color(0.63307154, 0.0047141425, 0.20312157, 1)
+correctShapeclick = true
