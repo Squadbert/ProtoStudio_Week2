@@ -1,16 +1,21 @@
 extends Node2D
+class_name ShapeclickStay
 
 @export var color:Color = Color.BLUE
+var area:Area2D = null
 @export var correctShapeclick:bool = false
-@export var move:bool = false
 var roundOngoing:bool = false
 
 func _ready() -> void:
-	$Shape.modulate = color
-
-func _process(delta: float) -> void:
-	if move && roundOngoing:
-		print("Moving!")
+	var children = get_children()
+	for child in children:
+		if child is Sprite2D:
+			child.modulate = color
+		elif child is Area2D:
+			area = child
+			area.input_event.connect(_on_area_2d_input_event)
+	if area == null:
+		print("Area not set.")
 
 func isLeftClick(event: InputEvent) -> bool:
 	if event is InputEventMouseButton and event.pressed:
@@ -18,7 +23,7 @@ func isLeftClick(event: InputEvent) -> bool:
 			return true
 	return false
 
-func _on_area_2d_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
+func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	if isLeftClick(event):
 		if correctShapeclick:
 			GameManager.clickedRightShape()

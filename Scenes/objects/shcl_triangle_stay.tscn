@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cskbd0kdt43ev"]
+
+[ext_resource type="Texture2D" uid="uid://d24k1ch2mtmhb" path="res://Assets/triangle.png" id="1_dqcsv"]
+[ext_resource type="Script" uid="uid://bf0sxnm2qkmub" path="res://Scripts/shcl_stay.gd" id="1_vkiec"]
+
+[node name="ShclTriangle" type="Node2D" unique_id=464818751]
+script = ExtResource("1_vkiec")
+
+[node name="Shape" type="Sprite2D" parent="." unique_id=1184648318]
+texture = ExtResource("1_dqcsv")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1183966450]
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="Area2D" unique_id=414784509]
+scale = Vector2(4, 4)
+polygon = PackedVector2Array(0, -8.25, -11.75, 9.25, 11.5, 9.25)

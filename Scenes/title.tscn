@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://d4cbhigt2tgrp"]
+
+[ext_resource type="Script" uid="uid://3perl5e2vkmt" path="res://Scripts/title.gd" id="1_w31pl"]
+
+[node name="Title" type="Node2D" unique_id=1317505697]
+script = ExtResource("1_w31pl")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=2020722190]
+color = Color(0.27883714, 0.029816976, 0.037110757, 1)
+polygon = PackedVector2Array(0, 0, 2000, 0, 2000, 1000, 0, 1000)
+
+[node name="Label" type="Label" parent="." unique_id=1565847215]
+offset_top = 101.0
+offset_right = 1152.0
+offset_bottom = 200.0
+theme_override_colors/font_color = Color(0, 0.27450982, 0.7529412, 1)
+theme_override_font_sizes/font_size = 72
+text = "Click FAST!!!"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1060488129]
+offset_top = 200.0
+offset_right = 1152.0
+offset_bottom = 299.0
+theme_override_colors/font_color = Color(0, 0.27450982, 0.7529412, 1)
+theme_override_font_sizes/font_size = 24
+text = "By Ethan Tenzin Wright"
+horizontal_alignment = 1

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d0mpumankf6th"]
+
+[ext_resource type="Script" uid="uid://ct2t83gl28hon" path="res://Scripts/shcl_move.gd" id="1_c562m"]
+[ext_resource type="Texture2D" uid="uid://d12nhdepxrjm8" path="res://Assets/circle.png" id="2_pj5ke"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4khem"]
+radius = 11.0
+
+[node name="ShclCircle" type="RigidBody2D" unique_id=1063203627]
+input_pickable = true
+gravity_scale = 0.0
+script = ExtResource("1_c562m")
+
+[node name="Shape" type="Sprite2D" parent="." unique_id=1184648318]
+texture = ExtResource("2_pj5ke")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=507656954]
+scale = Vector2(4, 4)
+shape = SubResource("CircleShape2D_4khem")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dl3atuushffye"]
+
+[ext_resource type="Script" uid="uid://ct2t83gl28hon" path="res://Scripts/shcl_move.gd" id="1_csp4j"]
+[ext_resource type="Texture2D" uid="uid://bu7fps7sqr3ip" path="res://Assets/square.png" id="2_luivq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s7m5r"]
+
+[node name="ShclSquare" type="RigidBody2D" unique_id=289599249]
+script = ExtResource("1_csp4j")
+
+[node name="Shape" type="Sprite2D" parent="." unique_id=1184648318]
+texture = ExtResource("2_luivq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=507656954]
+scale = Vector2(4, 4)
+shape = SubResource("RectangleShape2D_s7m5r")

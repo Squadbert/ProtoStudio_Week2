@@ -13,7 +13,6 @@ config_version=5
 config/name="ProtoStudio_Week2"
 run/main_scene="uid://b4dut7g40p8t"
 config/features=PackedStringArray("4.8", "Forward Plus")
-config/icon="res://Assets/icon.svg"
 
 [autoload]
 
