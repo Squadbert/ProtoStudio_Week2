@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://ct2t83gl28hon" path="res://Scripts/shcl_move.gd" id="1_k33yc"]
 
 [node name="ShclTriangle" type="RigidBody2D" unique_id=2080239484]
+gravity_scale = 0.0
 script = ExtResource("1_k33yc")
 
 [node name="Shape" type="Sprite2D" parent="." unique_id=1184648318]

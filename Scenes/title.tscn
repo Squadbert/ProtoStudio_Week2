@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://3perl5e2vkmt" path="res://Scripts/title.gd" id="1_w31pl"]
 
-[node name="Title" type="Node2D" unique_id=1317505697]
+[node name="Title" type="Node" unique_id=1094344764]
 script = ExtResource("1_w31pl")
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=2020722190]
@@ -26,3 +26,57 @@ theme_override_colors/font_color = Color(0, 0.27450982, 0.7529412, 1)
 theme_override_font_sizes/font_size = 24
 text = "By Ethan Tenzin Wright"
 horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=1883721201]
+offset_top = 288.0
+offset_right = 1152.0
+offset_bottom = 387.0
+theme_override_colors/font_color = Color(0, 0.27450982, 0.7529412, 1)
+theme_override_font_sizes/font_size = 24
+text = "Fastest Time: "
+horizontal_alignment = 1
+
+[node name="Tutorial" type="Button" parent="." unique_id=1762953732]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -527.0
+offset_right = -273.0
+offset_bottom = 151.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Tutorial"
+
+[node name="Start" type="Button" parent="." unique_id=737490758]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -127.0
+offset_right = 127.0
+offset_bottom = 151.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "5 Level Arcade Mode"
+
+[node name="Quit" type="Button" parent="." unique_id=900087857]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -127.0
+offset_top = 167.0
+offset_right = 127.0
+offset_bottom = 318.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Quit"
+
+[connection signal="pressed" from="Tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]

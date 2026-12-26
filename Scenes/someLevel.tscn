@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://b4dut7g40p8t"]
+
+[ext_resource type="Script" uid="uid://dtb3t0r76ketg" path="res://Scripts/main_level.gd" id="1_b5ki7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7380w"]
+size = Vector2(1590, 155)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cl88q"]
+size = Vector2(279, 838)
+
+[node name="SomeLevel" type="Node" unique_id=1056745974]
+script = ExtResource("1_b5ki7")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=797338254]
+color = Color(0.8093881, 0.5142614, 0.78266203, 1)
+polygon = PackedVector2Array(0, 0, 200, 0, 200, 650, 0, 650)
+
+[node name="Polygon2D2" type="Polygon2D" parent="." unique_id=512125875]
+position = Vector2(200, 0)
+color = Color(0.43419418, 0.26167208, 0.39584234, 1)
+polygon = PackedVector2Array(0, 0, 1000, 0, 1000, 650, 0, 650)
+
+[node name="Label" type="Label" parent="." unique_id=1194373741]
+offset_left = 31.0
+offset_top = 20.0
+offset_right = 157.0
+offset_bottom = 87.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "FIND:"
+
+[node name="Label2" type="Label" parent="." unique_id=615986909]
+offset_left = 31.0
+offset_top = 240.0
+offset_right = 157.0
+offset_bottom = 307.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "FIND:"
+
+[node name="Label3" type="Label" parent="." unique_id=254646804]
+offset_left = 31.0
+offset_top = 460.0
+offset_right = 157.0
+offset_bottom = 527.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "FIND:"
+
+[node name="Find" type="Node" parent="." unique_id=438310401]
+
+[node name="Node2D" type="Node2D" parent="Find" unique_id=510144761]
+position = Vector2(100, 160)
+
+[node name="Node2D2" type="Node2D" parent="Find" unique_id=469652857]
+position = Vector2(100, 380)
+
+[node name="Node2D3" type="Node2D" parent="Find" unique_id=25109896]
+position = Vector2(100, 600)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=309726889]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=369487756]
+position = Vector2(681, -77.5)
+shape = SubResource("RectangleShape2D_7380w")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1811978099]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1879694971]
+position = Vector2(686, 726)
+shape = SubResource("RectangleShape2D_7380w")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1688930260]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=976065220]
+position = Vector2(61, 322)
+shape = SubResource("RectangleShape2D_cl88q")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=1334035643]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=459609281]
+position = Vector2(1291, 340)
+shape = SubResource("RectangleShape2D_cl88q")

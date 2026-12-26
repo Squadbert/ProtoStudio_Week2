@@ -4,8 +4,8 @@ class_name ShapeclickMove
 @export var color:Color = Color.BLUE
 @export var correctShapeclick:bool = false
 @export var direction:Vector2 = Vector2.ZERO
-var roundOngoing:bool = false
 var setVelocity:bool = false
+var move:bool = true
 
 func _ready() -> void:
 	var mat = PhysicsMaterial.new()
@@ -19,7 +19,7 @@ func _ready() -> void:
 			child.modulate = color
 
 func _process(_delta: float) -> void:
-	if roundOngoing && !setVelocity:
+	if !setVelocity && move:
 		linear_velocity = direction.normalized() * 200
 		setVelocity = true
 

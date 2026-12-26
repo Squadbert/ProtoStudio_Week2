@@ -1,15 +1,16 @@
 [gd_scene format=3 uid="uid://dh2wuckrk57sc"]
 
-[ext_resource type="Script" uid="uid://ct2t83gl28hon" path="res://Scripts/shcl_move.gd" id="1_chxa7"]
-[ext_resource type="Texture2D" uid="uid://cudtnuw4obpb7" path="res://Assets/star.png" id="2_10h0y"]
+[ext_resource type="Script" uid="uid://ct2t83gl28hon" path="res://Scripts/shcl_move.gd" id="1_0ba8s"]
+[ext_resource type="Texture2D" uid="uid://cudtnuw4obpb7" path="res://Assets/star.png" id="2_72ne8"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4khem"]
 
 [node name="ShclStar" type="RigidBody2D" unique_id=771625148]
-script = ExtResource("1_chxa7")
+gravity_scale = 0.0
+script = ExtResource("1_0ba8s")
 
 [node name="Shape" type="Sprite2D" parent="." unique_id=1184648318]
-texture = ExtResource("2_10h0y")
+texture = ExtResource("2_72ne8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=507656954]
 scale = Vector2(4, 4)

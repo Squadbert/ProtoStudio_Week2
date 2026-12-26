@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="ProtoStudio_Week2"
-run/main_scene="uid://b4dut7g40p8t"
+run/main_scene="uid://d4cbhigt2tgrp"
 config/features=PackedStringArray("4.8", "Forward Plus")
 
 [autoload]

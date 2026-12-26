@@ -4,7 +4,6 @@ class_name ShapeclickStay
 @export var color:Color = Color.BLUE
 var area:Area2D = null
 @export var correctShapeclick:bool = false
-var roundOngoing:bool = false
 
 func _ready() -> void:
 	var children = get_children()
