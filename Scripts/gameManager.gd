@@ -1,13 +1,13 @@
 extends Node
 
-var oldBestTimer:float = 180.0
-var currentTimer:float = 180.0
+var oldBestTimer:float = 300.0
+var currentTimer:float = 300.0
 var bestScore:int = 0
 var currentLevel:int = 1
 var lost:bool = false
 
 func _process(_delta: float) -> void:
-	if currentTimer > 180:
+	if currentTimer > 300:
 		lost = true
 		get_tree().change_scene_to_file("res://Scenes/title.tscn")
 
@@ -23,8 +23,11 @@ func getBestScore():
 	#Check if new score
 	if oldBestTimer > currentTimer && !lost:
 		oldBestTimer = currentTimer
-		bestScore = 180 - int(currentTimer)
+		bestScore = 300 - int(currentTimer)
 	return bestScore
+
+func getScore():
+	return 300 - int(currentTimer)
 
 func clickedRightShape():
 	currentLevel += 1

@@ -6,6 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s7m5r"]
 
 [node name="ShclSquare" type="RigidBody2D" unique_id=289599249]
+input_pickable = true
 gravity_scale = 0.0
 script = ExtResource("1_sjh4h")
 

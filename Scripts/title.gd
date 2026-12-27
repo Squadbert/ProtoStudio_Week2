@@ -1,7 +1,11 @@
 extends Node
 
 func _ready() -> void:
-	$Label3.text = "Fastest Time: " + str(GameManager.getBestScore())
+	var score = GameManager.getBestScore()
+	if score >= 299:
+		$Label3.text = "Fastest Score: " + str(score) + "!\nGood job seeing the bigger picture!"
+	else:
+		$Label3.text = "Fastest Score: " + str(score) + "\nYour score this round: " + str(GameManager.getScore())
 
 func _on_tutorial_pressed() -> void:
 	pass

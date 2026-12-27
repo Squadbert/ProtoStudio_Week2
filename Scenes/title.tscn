@@ -28,9 +28,9 @@ text = "By Ethan Tenzin Wright"
 horizontal_alignment = 1
 
 [node name="Label3" type="Label" parent="." unique_id=1883721201]
-offset_top = 288.0
+offset_top = 245.0
 offset_right = 1152.0
-offset_bottom = 387.0
+offset_bottom = 344.0
 theme_override_colors/font_color = Color(0, 0.27450982, 0.7529412, 1)
 theme_override_font_sizes/font_size = 24
 text = "Fastest Time: "
